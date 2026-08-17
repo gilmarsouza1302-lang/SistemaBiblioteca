@@ -33,6 +33,6 @@ public class Livro extends ItemBiblioteca {
     // Define o valor da multa por dia de atraso para livros.
     @Override
     public double getMultaPorDia() {
-        return 2.50;
+        return 0.50;
     }
 }
