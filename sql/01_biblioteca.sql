@@ -59,7 +59,7 @@ CREATE TABLE emprestimo (
 -- Insere os itens de teste.
 INSERT INTO item (codigo, titulo, tipo, autor, edicao, disponivel)
 VALUES
-    (1, 'Java para Iniciantes', 'LIVRO', 'Herbert Schildt', NULL, TRUE),
+    (1, 'Java para Iniciantes', 'LIVRO', 'Herbert Schildt', NULL, FALSE),
     (2, 'POO com Java', 'LIVRO', 'Deitel', NULL, TRUE),
     (3, 'Revista Tecnologia', 'REVISTA', NULL, 'Edicao 10', TRUE),
     (4, 'Revista Programacao', 'REVISTA', NULL, 'Edicao 15', TRUE);
