@@ -26,9 +26,11 @@ public abstract class Usuario {
         quantidadeEmprestada++;
     }
 
-    // Diminui a quantidade de empréstimos.
+    // Diminui a quantidade de empréstimos, sem deixar ficar negativa.
     public void removerEmprestimo() {
-        quantidadeEmprestada--;
+        if (quantidadeEmprestada > 0) {
+            quantidadeEmprestada--;
+        }
     }
 
     // Cada tipo de usuário define seu próprio limite.

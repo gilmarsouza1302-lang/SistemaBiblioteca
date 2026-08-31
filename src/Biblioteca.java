@@ -22,6 +22,8 @@ public class Biblioteca {
                 return;
             }
         }
+
+        System.out.println("Acervo cheio, não foi possível cadastrar: " + item.getTitulo());
     }
 
     // Cadastra o usuário na primeira posição disponível.
@@ -35,6 +37,8 @@ public class Biblioteca {
                 return;
             }
         }
+
+        System.out.println("Limite de usuários cadastrados atingido: " + usuario.getNome());
     }
 
     // Realiza o empréstimo respeitando as regras da biblioteca.
